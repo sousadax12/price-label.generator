@@ -15,8 +15,7 @@ import {
   LogOut,
   Menu,
   X,
-  Printer,
-  ListOrdered
+  Printer
 } from 'lucide-react';
 
 const navigationItems = [
@@ -29,11 +28,6 @@ const navigationItems = [
     name: 'Imprimir',
     href: '/print',
     icon: Printer
-  },
-  {
-    name: 'Filas',
-    href: '/queues',
-    icon: ListOrdered
   },
 ];
 
