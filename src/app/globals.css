@@ -122,6 +122,31 @@
   }
 }
 
+/* Label boxes: the same size, font and template fit on screen and on paper */
+.print-label {
+  width: 80mm;
+  height: 50mm;
+  padding: 4mm;
+  box-sizing: border-box;
+  flex: none;
+  font-family: Arial, sans-serif;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.print-label-small {
+  width: 65mm;
+  height: 35mm;
+  padding: 2mm;
+  box-sizing: border-box;
+  flex: none;
+  font-family: Arial, sans-serif;
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
 /* Print-specific styles for label printing */
 @media print {
   /* Optimize page layout for printing */

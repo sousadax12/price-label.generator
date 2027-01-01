@@ -1,12 +1,14 @@
 'use client'
 import { Product, ProductCategory, Unit } from "@/types/product";
 import Image from "next/image";
+import useFitText from "@/lib/useFitText";
 
 interface NormalLabelProps {
   product: Product;
 }
 
 export default function NormalLabel({ product }: NormalLabelProps) {
+  const descriptionRef = useFitText<HTMLSpanElement>(product.description, 30, 12);
 
 
   const getCategoryImage = (category: ProductCategory) => {
@@ -16,12 +18,7 @@ export default function NormalLabel({ product }: NormalLabelProps) {
   return (
     <div 
       className="print-label border border-gray-300 p-3 bg-white print:border-black print:border-2 print:break-inside-avoid print:page-break-inside-avoid relative"
-      style={{
-        backgroundImage: 'url(/precario.png)',
-        backgroundSize: 'contain',
-        backgroundPosition: 'center',
-        backgroundRepeat: 'no-repeat'
-      }}
+      style={{ backgroundImage: 'url(/precario.png)' }}
     >
       {/* Header with Category and Unit */}
       <div className="flex justify-between items-center mb-2">
@@ -46,8 +43,10 @@ export default function NormalLabel({ product }: NormalLabelProps) {
 
       {/* Product Description */}
       <div className="mb-3 flex items-center justify-center" style={{ height: '70px', width: '100%', backgroundColor: 'oklch(0.98 0 0)' }}>
-        <span className="font-bold text-3xl leading-tight text-gray-900 print:text-black break-words text-center">
-          {product.description}
+        <span ref={descriptionRef} className="font-bold leading-tight text-gray-900 print:text-black text-center">
+          {product.description.split('#').map((line, i) => (
+            <span key={i} className="block">{line}</span>
+          ))}
         </span>
       </div>
     </div>
