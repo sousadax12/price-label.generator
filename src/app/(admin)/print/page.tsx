@@ -153,7 +153,7 @@ export default function PrintPage() {
               </Card>
 
               {/* Labels Grid - Optimized for printing */}
-              <div className="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-2 xl:grid-cols-2 gap-2 print:grid-cols-2 print:gap-2">
+              <div className="flex flex-wrap items-start gap-2">
                 {products.map((product) => (
                   <PrintLabel key={product.id} product={product} />
                 ))}
