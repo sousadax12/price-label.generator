@@ -71,9 +71,9 @@ yarn dev
 
 ## Technology Stack
 
-- **Next.js 15** - React framework with App Router
+- **Next.js 16** - React framework with App Router
 - **React 19** - UI library with TypeScript
-- **Firebase 11** - Authentication and Firestore database
+- **Firebase 13** - Authentication and Firestore database
 - **Tailwind CSS 4** - Utility-first CSS framework
 - **shadcn/ui** - Component library with Radix UI primitives
 - **Lucide React** - Icon library
