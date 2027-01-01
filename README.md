@@ -39,7 +39,7 @@ The application supports the following food categories with custom icons:
 
 ## Prerequisites
 
-- Node.js 18 or higher
+- Node.js 24.12 or a later 24.x release (Firebase 13 requires 24.12; `engines` in package.json also sets the Node.js version Vercel builds with)
 - npm or yarn package manager
 - Firebase project with Firestore and Authentication enabled
 
@@ -71,9 +71,9 @@ yarn dev
 
 ## Technology Stack
 
-- **Next.js 15** - React framework with App Router
+- **Next.js 16** - React framework with App Router
 - **React 19** - UI library with TypeScript
-- **Firebase 11** - Authentication and Firestore database
+- **Firebase 13** - Authentication and Firestore database
 - **Tailwind CSS 4** - Utility-first CSS framework
 - **shadcn/ui** - Component library with Radix UI primitives
 - **Lucide React** - Icon library

@@ -33,9 +33,9 @@ The development server runs on http://localhost:3000.
 This is a Next.js 13+ application with Firebase integration for authentication and data storage, using the App Router pattern.
 
 ### Core Technologies
-- **Next.js 15.3.4** with App Router
+- **Next.js 16** with App Router
 - **React 19** with TypeScript
-- **Firebase 11** for authentication and Firestore database  
+- **Firebase 13** for authentication and Firestore database  
 - **Tailwind CSS 4** for styling
 - **shadcn/ui** component library with Radix UI primitives
 
