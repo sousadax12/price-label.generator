@@ -1,6 +1,9 @@
 name: Dependabot reviewer
 
-on: pull_request_target
+# Not pull_request_target: GitHub blocks that event in public repositories by
+# default. Runs Dependabot triggers on pull_request get a read-only token,
+# which the permissions below raise to what merging and reviewing need.
+on: pull_request
 
 permissions:
   pull-requests: write
